@@ -103,7 +103,7 @@ plotly==6.6.0
 polars==1.39.3
 polars-runtime-32==1.39.3
 prompt_toolkit==3.0.50
-protobuf==6.32.0
+protobuf==6.33.5
 psutil==7.0.0
 pure_eval==0.2.3
 pycairo==1.29.0
